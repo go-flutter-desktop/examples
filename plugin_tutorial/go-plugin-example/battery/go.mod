@@ -1,6 +1,6 @@
 module github.com/go-flutter-desktop/plugins/go-plugin-example/battery
 
-go 1.19
+go 1.25.0
 
 require github.com/go-flutter-desktop/go-flutter v0.52.2
 
@@ -10,5 +10,5 @@ require (
 	github.com/go-gl/glfw/v3.3/glfw v0.0.0-20220712193148-63cf1f4ef61f // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	golang.org/x/sys v0.0.0-20220722155257-8c9f86f7a55f // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )

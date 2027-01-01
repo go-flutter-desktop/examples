@@ -1,6 +1,6 @@
 module github.com/go-flutter-desktop/plugins/xbox
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/go-flutter-desktop/go-flutter v0.52.2
@@ -12,5 +12,5 @@ require (
 	github.com/go-gl/gl v0.0.0-20211210172815-726fda9656d6 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	golang.org/x/sys v0.0.0-20220722155257-8c9f86f7a55f // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
